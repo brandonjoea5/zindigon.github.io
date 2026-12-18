@@ -4,10 +4,15 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Zindigon · Games, worlds, and the web.</title>
-  <meta name="description" content="Zindigon is an independent studio building games, original worlds, and modern websites."/>
+  <title>Zindigon · Indie games by one developer</title>
+  <meta name="description" content="Zindigon is a one-person game studio. Elemental Rift, Nexus Defense: Infinity, Zombie Last Stand and AetherFall are out now, and something much bigger is in production."/>
+  <meta property="og:title" content="Zindigon · Something bigger is coming"/>
+  <meta property="og:description" content="Four games out. A much bigger one in production. Get the first look."/>
+  <meta property="og:image" content="https://zindigon.com/assets/img/hero-next.jpg"/>
+  <link rel="canonical" href="https://zindigon.com/"/>
   <link rel="stylesheet" href="assets/site.css"/>
   <link rel="stylesheet" href="assets/nav.css"/>
+  <link rel="stylesheet" href="assets/home.css"/>
   <script src="assets/nav.js" defer></script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1PJ7GDPE20"></script>
@@ -18,126 +23,133 @@
     gtag('config', 'G-1PJ7GDPE20');
   </script>
 </head>
-<body class="bg-nebula">
-
-<div id="fx" aria-hidden="true">
-  <div class="fx-grid"></div>
-  <div class="fx-glow"></div>
-  <div class="fx-grain"></div>
-</div>
+<body class="h-page">
 
 <main>
-  <section class="hero" data-screen-label="01 Home Hero">
-    <span class="eyebrow"><span class="dot"></span> Independent studio · est. 2024</span>
-    <h1 class="display">Games, worlds,<br/><em>and the web.</em></h1>
-    <p class="lede">Zindigon ships original games and the systems behind them, built by one developer with a habit of finishing things. Right now, that means <em>Elemental Rift</em>.</p>
-    <div class="row">
-      <a class="btn btn-primary" href="/elementalrift/">Play Elemental Rift <span class="arrow">→</span></a>
-      <a class="btn btn-secondary" href="/games/">All games</a>
-    </div>
-    <div class="hero-meta">
-      <div class="item">Status<strong id="lastUpdate">·</strong></div>
-      <div class="item">Games shipped<strong>4 live</strong></div>
-      <div class="item">Active project<strong>Elemental Rift</strong></div>
-      <div class="item">Available for<strong>Web work</strong></div>
+  <section class="h-hero">
+    <img class="h-hero-bg" src="assets/img/hero-next.jpg" alt="" fetchpriority="high"/>
+    <div class="h-hero-inner">
+      <div class="h-kicker">Zindigon · a one-person game studio</div>
+      <h1>Something bigger is coming.</h1>
+      <p class="h-lede">Four games are out on iPhone and Android. Now I'm building something far bigger, on my own. Get the first look before anyone else.</p>
+      <form class="h-signup" id="earlyAccess" novalidate>
+        <input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Email address"/>
+        <button class="h-btn" type="submit">Get early access</button>
+      </form>
+      <div class="h-msg" id="earlyAccessMsg" role="status"></div>
+      <div class="h-note">No spam. One email when there's something real to show. Unsubscribe anytime. <a href="/privacy/" style="text-decoration:underline">Privacy</a></div>
     </div>
   </section>
 
-  <section data-screen-label="02 Featured">
-    <div class="section-head">
-      <span class="label">· Featured</span>
-      <h2>Elemental Rift</h2>
-      <span class="meta">Live playtest · open</span>
-    </div>
-    <div class="featured">
-      <div class="featured-grid">
-        <div class="featured-body">
-          <span class="featured-eyebrow">Now playing</span>
-          <h2>Master the elements.<br/>Climb the rift.</h2>
-          <p>A tower-defense roguelike where elements stack, classes evolve, and bosses adapt. Built around tight loops, real progression, and runs that actually feel different.</p>
-          <div class="featured-stats">
-            <div class="stat"><div class="k">Updates</div><div class="v">70+</div></div>
-            <div class="stat"><div class="k">Saves</div><div class="v">Cloud</div></div>
-            <div class="stat"><div class="k">Cost</div><div class="v">Free</div></div>
+  <section class="h-section">
+    <div class="h-wrap">
+      <div class="h-section-head">
+        <h2>Play now</h2>
+        <p>Free to play. Made, art-directed and shipped by one developer.</p>
+      </div>
+
+      <div class="h-games">
+        <article class="h-game" style="--accent-c:#b388ff">
+          <div class="h-game-info">
+            <div class="h-game-top"><img src="assets/img/icon-elemental-rift.jpg" alt="Elemental Rift icon" loading="lazy"/><div><h3>Elemental Rift</h3><div class="h-genre">Fantasy action RPG</div></div></div>
+            <p>Pick a Mage, Warrior or Rogue, bind them to one of eight elements, and chase Cosmic gear through boss fights, the endless Infinity Rift and a new season every two weeks.</p>
+            <div class="h-stores">
+              <a class="h-store" href="https://apps.apple.com/us/app/elemental-rift/id6833572511" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8-.7 0-1.9-.8-3-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.6zM14.1 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>App Store</a>
+              <a class="h-more" href="/elementalrift/">About the game</a>
+            </div>
           </div>
-          <div class="featured-cta row">
-            <a class="btn btn-primary" href="/elementalrift/">Play now <span class="arrow">→</span></a>
-            <a class="btn btn-ghost" href="/elementalrift/version-history/">Version history</a>
+          <div class="h-shots wide"><img src="assets/img/er-1.jpg" alt="Elemental Rift combat" loading="lazy"/><img src="assets/img/er-2.jpg" alt="Elemental Rift boss fight" loading="lazy"/><img src="assets/img/er-3.jpg" alt="Elemental Rift gear" loading="lazy"/></div>
+        </article>
+
+        <article class="h-game" style="--accent-c:#4fd1ff">
+          <div class="h-game-info">
+            <div class="h-game-top"><img src="assets/img/icon-nexus-defense.jpg" alt="Nexus Defense: Infinity icon" loading="lazy"/><div><h3>Nexus Defense: Infinity</h3><div class="h-genre">Merge-dice tower defense</div></div></div>
+            <p>Merge elemental dice, build a five-die deck and hold the Nexus against waves that keep getting meaner. New on the App Store.</p>
+            <div class="h-stores">
+              <a class="h-store" href="https://apps.apple.com/us/app/nexus-defense-infinity/id6834518385" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8-.7 0-1.9-.8-3-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.6zM14.1 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>App Store</a>
+              <a class="h-store alt" href="/testers/">Android: join the test</a>
+              <a class="h-more" href="/nexusdefense/">About the game</a>
+            </div>
+          </div>
+          <div class="h-shots"><img src="assets/img/nexus-1.jpg" alt="Nexus Defense merging dice" loading="lazy"/><img src="assets/img/nexus-2.jpg" alt="Nexus Defense run upgrades" loading="lazy"/><img src="assets/img/nexus-3.jpg" alt="Nexus Defense late waves" loading="lazy"/></div>
+        </article>
+
+        <article class="h-game" style="--accent-c:#9be15d">
+          <div class="h-game-info">
+            <div class="h-game-top"><img src="assets/img/icon-zombie-last-stand.jpg" alt="Zombie Last Stand icon" loading="lazy"/><div><h3>Zombie Last Stand</h3><div class="h-genre">Zombie survival shooter</div></div></div>
+            <p>One thumb, one barricade, endless waves. Drag to aim, unlock five guns, blast bosses and ascend stronger every run.</p>
+            <div class="h-stores">
+              <a class="h-store" href="https://apps.apple.com/us/app/zombie-last-stand/id6842250384" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8-.7 0-1.9-.8-3-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.6zM14.1 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>App Store</a>
+              <a class="h-store alt" href="/testers/">Android: join the test</a>
+            </div>
+          </div>
+          <div class="h-shots"><img src="assets/img/zls-1.jpg" alt="Zombie Last Stand horde" loading="lazy"/><img src="assets/img/zls-2.jpg" alt="Zombie Last Stand boss" loading="lazy"/><img src="assets/img/zls-3.jpg" alt="Zombie Last Stand weapons" loading="lazy"/></div>
+        </article>
+
+        <article class="h-game" style="--accent-c:#c79bff">
+          <div class="h-game-info">
+            <div class="h-game-top"><img src="assets/img/icon-aetherfall.jpg" alt="AetherFall: Last Fortress icon" loading="lazy"/><div><h3>AetherFall: Last Fortress</h3><div class="h-genre">Lane battle strategy</div></div></div>
+            <p>Summon an army of ten unit types, choose your Keeper and march on the Aether Portal across 300 stages and a full story campaign.</p>
+            <div class="h-stores">
+              <a class="h-store" href="https://play.google.com/store/apps/details?id=com.zindigon.aetherfall" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .4.4.6.7.4l10.7-9.2c.2-.2.2-.6 0-.8L4.7 2.4c-.3-.2-.7 0-.7.4zm12.8 7.6-2.4 2 2.4 2.1 3.3-1.9c.5-.3.5-1 0-1.3l-3.3-1.9z"/></svg>Google Play</a>
+              <span class="h-store alt" style="cursor:default">iPhone: coming soon</span>
+              <a class="h-more" href="/aetherfall/">About the game</a>
+            </div>
+          </div>
+          <div class="h-shots wide"><img src="assets/img/aetherfall-1.jpg" alt="AetherFall battle" loading="lazy"/><img src="assets/img/aetherfall-2.jpg" alt="AetherFall army" loading="lazy"/><img src="assets/img/aetherfall-3.jpg" alt="AetherFall portal" loading="lazy"/></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="h-section">
+    <div class="h-wrap">
+      <div class="h-about">
+        <img class="h-photo" src="assets/img/brandon.jpg" alt="Brandon, the developer behind Zindigon, at his desk" loading="lazy"/>
+        <div>
+          <div class="h-kicker">The studio</div>
+          <h2>One developer. No publisher.</h2>
+          <p>Zindigon is me, Brandon. I design, build and ship every game here myself, and I use AI tools to move faster than one person otherwise could.</p>
+          <p>That's a budget decision, not a shortcut. Every dollar these games make goes back into the projects, better hardware and real artists.</p>
+          <p>Four games are out. The next one is a lot bigger.</p>
+          <div class="h-social" style="margin-top:18px">
+            <a href="https://discord.gg/n8nBguZtvw" target="_blank" rel="noopener">Discord</a>
+            <a href="https://www.tiktok.com/@zindigon96" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://www.youtube.com/@Zindigon" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://www.instagram.com/zindigon" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://x.com/Zindigon" target="_blank" rel="noopener">X</a>
+            <a href="https://bsky.app/profile/zindigon.bsky.social" target="_blank" rel="noopener">Bluesky</a>
           </div>
         </div>
-        <aside class="featured-side">
-          <div class="versions-head">
-            <span class="t">Recent updates</span>
-            <span class="live">Live</span>
-          </div>
-          <ul class="versions" id="versions-list"></ul>
-        </aside>
       </div>
     </div>
   </section>
 
-  <section data-screen-label="03 Leaderboard">
-    <div class="section-head">
-      <span class="label">· Live</span>
-      <h2>Boss damage leaderboard</h2>
-      <span class="meta" id="lb-meta">loading…</span>
-    </div>
-    <div class="lb">
-      <div class="lb-head">
-        <span class="t">Top runs · all classes</span>
-        <button class="lb-refresh" id="lb-refresh">↻ Refresh</button>
-      </div>
-      <div id="lb-body" data-limit="10">
-        <div class="lb-loading">Loading scores<span class="dots"><i></i><i></i><i></i></span></div>
+  <section class="h-section">
+    <div class="h-wrap">
+      <div class="h-section-head"><h2>More from Zindigon</h2></div>
+      <div class="h-small-grid">
+        <a class="h-small" href="/testers/"><strong>Become a tester</strong><span>Early Android builds of new games and updates.</span></a>
+        <a class="h-small" href="/stories/bloodline-zero/"><strong>Bloodline Zero</strong><span>An original supernatural series. Episode 1 is free to read.</span></a>
+        <a class="h-small" href="/hypercell/"><strong>HyperCell</strong><span>A fast browser runner built for 90-second loops.</span></a>
+        <a class="h-small" href="/tinyjumper/"><strong>Tiny Jumper</strong><span>A one-button browser runner.</span></a>
       </div>
     </div>
   </section>
-  <section data-screen-label="04 Games">
-    <div class="section-head">
-      <span class="label">· Catalog</span>
-      <h2>Other games</h2>
-      <a class="link-arrow" href="/games/">View all →</a>
-    </div>
-    <div class="projects">
-      <a class="project" href="/aetherfall/">
-        <span class="num">02</span>
-        <span class="tag">Game · Strategy</span>
-        <h3>AetherFall</h3>
-        <p>Summon an army, choose your Keeper, and destroy the Aether Portal across 300 stages. Coming soon to iPhone.</p>
-        <div class="foot"><span class="status">In development</span><span class="arrow-icon">→</span></div>
-      </a>
-      <a class="project" href="/hypercell/">
-        <span class="num">03</span>
-        <span class="tag">Game · Arcade runner</span>
-        <h3>HyperCell</h3>
-        <p>Fast-paced cube runner. Speed, precision, momentum, reaction. Designed to be replayed in 90 seconds.</p>
-        <div class="foot"><span class="status live">Live</span><span class="arrow-icon">→</span></div>
-      </a>
-      <a class="project" href="/nexusdefense/">
-        <span class="num">04</span>
-        <span class="tag">Game · Strategy</span>
-        <h3>Nexus Defense</h3>
-        <p>Build defenses, survive escalating waves, and experiment with evolving strategy systems.</p>
-        <div class="foot"><span class="status live">Live</span><span class="arrow-icon">→</span></div>
-      </a>
-      <a class="project" href="/tornix/">
-        <span class="num">05</span>
-        <span class="tag">Tournament hosting · Paused</span>
-        <h3>Tornix</h3>
-        <p>A tournament hosting platform: brackets, entry fees, and results tracking. Built and shipped, but not currently in active development.</p>
-        <div class="foot"><span class="status">Paused</span><span class="arrow-icon">→</span></div>
-      </a>
-      <a class="project wide" href="/stories/bloodline-zero/">
-        <span class="num">06</span>
-        <span class="tag">Fiction · Serialized</span>
-        <h3>Bloodline Zero</h3>
-        <p>An original supernatural thriller about bloodlines, hidden power, and an organization that controls the narrative. Episode 1 is free to read.</p>
-        <div class="foot"><span class="status live">Live</span><span class="arrow-icon">→</span></div>
-      </a>
+
+  <section class="h-end">
+    <div class="h-wrap" style="text-align:center">
+      <h2 class="h-display" style="font-size:clamp(32px,4.4vw,52px);color:#fff">Be there for the first look.</h2>
+      <p style="color:rgba(255,255,255,.65);margin:12px auto 22px;max-width:48ch">Join the early access list and you'll hear about the next project before it's public.</p>
+      <form class="h-signup" id="earlyAccess2" novalidate style="margin:0 auto">
+        <input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Email address"/>
+        <button class="h-btn" type="submit">Get early access</button>
+      </form>
+      <div class="h-msg" id="earlyAccessMsg2" role="status"></div>
     </div>
   </section>
 </main>
 
-<script src="assets/site.js" defer></script>
+<script src="assets/early-access.js" defer></script>
 </body>
 </html>
