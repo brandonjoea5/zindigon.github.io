@@ -40,10 +40,11 @@
               Games <span class="zin-caret" aria-hidden="true"></span>
             </button>
             <div class="zin-drop-menu" role="menu">
-              <a href="/games/#play-now" role="menuitem">Play Now</a>
-              <a href="/games/#in-development" role="menuitem">In Development</a>
-              <a href="/games/#prototypes" role="menuitem">Prototypes</a>
-              <a href="/games/#archive" role="menuitem">Paused / Archive</a>
+              <a href="/elementalrift/" role="menuitem">Elemental Rift</a>
+              <a href="/nexusdefense/" role="menuitem">Nexus Defense: Infinity</a>
+              <a href="/zombielaststand/" role="menuitem">Zombie Last Stand</a>
+              <a href="/aetherfall/" role="menuitem">AetherFall</a>
+              <a href="/games/" role="menuitem">All games</a>
             </div>
           </div>
 
@@ -82,10 +83,11 @@
             Games <span class="zin-caret" aria-hidden="true"></span>
           </button>
           <div class="zin-mobile-group-menu">
-            <a href="/games/#play-now">Play Now</a>
-            <a href="/games/#in-development">In Development</a>
-            <a href="/games/#prototypes">Prototypes</a>
-            <a href="/games/#archive">Paused / Archive</a>
+            <a href="/elementalrift/">Elemental Rift</a>
+            <a href="/nexusdefense/">Nexus Defense: Infinity</a>
+            <a href="/zombielaststand/">Zombie Last Stand</a>
+            <a href="/aetherfall/">AetherFall</a>
+            <a href="/games/">All games</a>
           </div>
         </div>
 
@@ -122,7 +124,7 @@
             <span class="zin-brand-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 3 L14 3 L2 13 L14 13"/></svg></span>
             <span class="zin-brand-name">Zindigon</span>
           </div>
-          <p style="font-size:13px; max-width:36ch; color:var(--fg-mute);">Independent studio. Games, tools, and original worlds.</p>
+          <p style="font-size:13px; max-width:36ch; color:var(--fg-mute);">A one-person game studio. Something bigger is in production.</p>
         </div>
         <div class="zin-footer-col">
           <h4>Studio</h4>
@@ -136,9 +138,10 @@
           <h4>Games</h4>
           <ul>
             <li><a href="/elementalrift/">Elemental Rift</a></li>
+            <li><a href="/nexusdefense/">Nexus Defense: Infinity</a></li>
+            <li><a href="/zombielaststand/">Zombie Last Stand</a></li>
             <li><a href="/aetherfall/">AetherFall</a></li>
-            <li><a href="/hypercell/">HyperCell</a></li>
-            <li><a href="/nexusdefense/">Nexus Defense</a></li>
+            <li><a href="/testers/">Become a tester</a></li>
           </ul>
         </div>
         <div class="zin-footer-col">
@@ -205,7 +208,7 @@
   /* ───────── Active nav highlighting ─────────────────────────── */
 
   const GROUPS = {
-    games: ["/games/", "/aetherfall/", "/elementalrift/", "/hypercell/", "/nexusdefense/", "/tinyjumper/", "/tornix/", "/stackforge/", "/pbjstreats/"],
+    games: ["/games/", "/zombielaststand/", "/testers/", "/aetherfall/", "/elementalrift/", "/hypercell/", "/nexusdefense/", "/tinyjumper/", "/tornix/", "/stackforge/", "/pbjstreats/"],
     tools: ["/dcuo/", "/toondata/", "/builds/", "/lol/"],
     stories: ["/stories/", "/bloodline-zero/"],
     contact: ["/contact/", "/contact.html"],
