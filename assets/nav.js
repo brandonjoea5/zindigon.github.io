@@ -27,7 +27,7 @@
       <nav class="zin-nav" aria-label="Primary">
         <a class="zin-brand" href="/">
           <span class="zin-brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 16 16"><path d="M2 3 L14 3 L2 13 L14 13"/></svg>
+            <img src="/assets/img/logo-z.png" alt="" width="28" height="28"/>
           </span>
           <span class="zin-brand-name">Zindigon</span>
         </a>
@@ -54,7 +54,6 @@
             </button>
             <div class="zin-drop-menu" role="menu">
               <a href="/dcuo/" role="menuitem">DCUO</a>
-              <a href="/lol/" role="menuitem">Zindigon League</a>
             </div>
           </div>
 
@@ -97,7 +96,6 @@
           </button>
           <div class="zin-mobile-group-menu">
             <a href="/dcuo/">DCUO</a>
-            <a href="/lol/">Zindigon League</a>
           </div>
         </div>
 
@@ -121,7 +119,7 @@
       <div class="zin-footer-inner">
         <div class="zin-footer-col">
           <div class="zin-brand" style="margin-bottom:14px;">
-            <span class="zin-brand-mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 3 L14 3 L2 13 L14 13"/></svg></span>
+            <span class="zin-brand-mark" aria-hidden="true"><img src="/assets/img/logo-z.png" alt="" width="28" height="28"/></span>
             <span class="zin-brand-name">Zindigon</span>
           </div>
           <p style="font-size:13px; max-width:36ch; color:var(--fg-mute);">A one-person game studio. Something bigger is in production.</p>
@@ -148,7 +146,6 @@
           <h4>Tools &amp; Stories</h4>
           <ul>
             <li><a href="/dcuo/">DCUO Tools</a></li>
-            <li><a href="/lol/">Zindigon League</a></li>
             <li><a href="/stories/bloodline-zero/">Bloodline Zero</a></li>
           </ul>
         </div>
@@ -208,7 +205,7 @@
   /* ───────── Active nav highlighting ─────────────────────────── */
 
   const GROUPS = {
-    games: ["/games/", "/zombielaststand/", "/testers/", "/aetherfall/", "/elementalrift/", "/hypercell/", "/nexusdefense/", "/tinyjumper/", "/tornix/", "/stackforge/", "/pbjstreats/"],
+    games: ["/games/", "/zombielaststand/", "/testers/", "/aetherfall/", "/elementalrift/", "/nexusdefense/", "/tornix/", "/pbjstreats/"],
     tools: ["/dcuo/", "/toondata/", "/builds/", "/lol/"],
     stories: ["/stories/", "/bloodline-zero/"],
     contact: ["/contact/", "/contact.html"],

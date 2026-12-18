@@ -326,3 +326,7 @@
 .zin-info { color: var(--accent); font-size: 13px; margin: 0 0 12px; }
 .zin-switch { margin: 16px 0 0; font-size: 13px; color: var(--fg-mute); text-align: center; }
 .zin-switch a { color: var(--accent); }
+
+/* Z logo image (Dec 2026) */
+.zin-brand-mark { overflow: hidden; padding: 0 !important; background: none !important; border: 0 !important; }
+.zin-brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
